@@ -1,0 +1,41 @@
+* { margin: 0; 
+    padding: 0; box-sizing: border-box; }
+
+
+    body {
+         font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    }
+
+.full {
+   min-height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-image: url('https://s.yimg.com/ny/api/res/1.2/O_uWd1kkP0abvuCzpOdc_A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04Mjg7Y2Y9d2VicA--/https://media.zenfs.com/en/southern_living_806/e93dba468f62b46f3492220b9c4da244');
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   padding: 50px 0px 50px 0px;
+}
+
+h1{
+    font-size: 102px;
+    margin-bottom: 20px;
+    font-style: italic;
+    text-align: center;
+    font-weight: 900;
+    color: rgb(253, 253, 253);
+}
+
+img {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    border: 12px solid cornflowerblue;
+    object-fit: cover;
+}
